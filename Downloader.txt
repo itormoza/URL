@@ -1,1 +1,4 @@
-https://insta.jui.ir/
+# InstaQueue config
+URL=https://insta.jui.ir/
+DEBUG_URL=http://10.0.2.2:8080
+CLIENT_KEY=79bdf6f0df6a5d8e4c71a7f9ff270641505d090947be897d37364b765be43613
